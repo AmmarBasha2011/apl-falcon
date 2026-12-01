@@ -1,0 +1,20 @@
+{
+  "name": "falcon",
+  "package": "falcon",
+  "version": "1.0.0",
+  "title": "مكتبة falcon — واجهات API للغة APL",
+  "description": "واجهات API. كلمات عربية للغة APL تلف حزمة falcon.",
+  "entry": "falcon_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "falcon"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "falcon"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-falcon"
+}
